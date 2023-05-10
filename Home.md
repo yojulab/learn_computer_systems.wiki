@@ -1,0 +1,5 @@
+- refer : [00.ComputerSystem](https://docs.google.com/presentation/d/1UlpUtQa7M9QFtBMmxc4brv2QFVZIIpaS1oan_RSl2BE/edit#slide=id.g101fe848d03_0_0)
+## Operating System
+![https://en.wikipedia.org/wiki/Application_software](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/165px-Operating_system_placement.svg.png)
+## Computer OSs
+![https://www.softwaretestinghelp.com/best-operating-systems/](https://www.softwaretestinghelp.com/wp-content/qa/uploads/2019/09/OPerating-Systems-list.png)
