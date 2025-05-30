@@ -260,9 +260,3 @@ free -h
 | **함수 사용** | 반복 코드는 함수로 | ```bash<br>log_message() {<br>  echo "$(date): $1"<br>}``` |
 | **주석 작성** | 코드 설명 추가 | `# 사용자 입력 검증` |
 | **들여쓰기** | 일관된 들여쓰기 | 2칸 또는 4칸 공백 |
-
----
-
-**참고 자료**
-- Bash Manual: https://www.gnu.org/software/bash/manual/
-- Advanced Bash-Scripting Guide: https://tldp.org/LDP/abs/html/
