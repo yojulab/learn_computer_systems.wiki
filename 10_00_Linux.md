@@ -1,0 +1,2 @@
+- [04.linux](https://docs.google.com/presentation/d/1tetpo7jx-LIAZi7SttypYX1RTG0jzI15s8k4NNeRlDE/edit?usp=sharing)
+![[history of OS](https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fe21s2vb3a2a81.png%3Fwidth%3D4613%26format%3Dpng%26auto%3Dwebp%26s%3Da2bc24827b9caf90eb0c85dae83893976a6d8183)](https://preview.redd.it/e21s2vb3a2a81.png?width=4613&format=png&auto=webp&s=a2bc24827b9caf90eb0c85dae83893976a6d8183)
