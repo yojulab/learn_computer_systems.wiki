@@ -1,5 +1,63 @@
-# Linux 권한 관리 명령어 완전 가이드
+### 6.1 사용자와 그룹 관리
+- **사용자 정보 확인**
+  ```bash
+  whoami                       # 현재 사용자
+  id                           # 사용자 ID 정보
+  groups                       # 소속 그룹 확인
+  cat /etc/passwd             # 시스템 사용자 목록
+  ```
 
+### 6.2 파일 권한 관리
+- **권한 구조**
+  ```mermaid
+  graph LR
+      A[Permission] --> B[User]
+      A --> C[Group]
+      A --> D[Others]
+      
+      B --> E[r w x]
+      C --> F[r w x]
+      D --> G[r w x]
+  ```
+
+- **권한 표기법**
+  ```bash
+  # 기호 표기법
+  rwx rwx rwx    # 소유자, 그룹, 기타
+  
+  # 숫자 표기법
+  7 = 4+2+1 = rwx
+  6 = 4+2   = rw-
+  5 = 4+1   = r-x
+  4 = 4     = r--
+  ```
+
+- **권한 변경**
+  ```bash
+  chmod 755 filename.txt       # 숫자로 권한 변경
+  chmod u+x filename.txt       # 사용자에게 실행 권한 추가
+  chmod g-w filename.txt       # 그룹에서 쓰기 권한 제거
+  chmod o=r filename.txt       # 기타 사용자에게 읽기 권한만
+  ```
+
+### 6.3 소유권 변경
+- **소유자와 그룹 변경**
+  ```bash
+  chown user:group filename.txt    # 소유자와 그룹 변경
+  chown user filename.txt          # 소유자만 변경
+  chown :group filename.txt        # 그룹만 변경
+  chown -R user:group directory/   # 디렉터리 재귀적 변경
+  ```
+
+### 6.4 슈퍼 사용자 권한
+- **sudo 사용법**
+  ```bash
+  sudo command                 # 관리자 권한으로 명령 실행
+  sudo -u username command     # 특정 사용자 권한으로 실행
+  sudo su                      # 루트 사용자로 전환
+  sudo -l                      # 사용 가능한 sudo 명령 확인
+  ```
+-----------------------------------------------------
 ## 1. Linux 권한 시스템 개요
 
 ### 1.1 권한의 기본 개념
