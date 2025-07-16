@@ -278,5 +278,3 @@ sudo chown $USER:$USER filename  # 현재 사용자로 소유권 변경
 find directory/ -type d -exec chmod 755 {} \;  # 디렉터리
 find directory/ -type f -exec chmod 644 {} \;  # 파일
 ```
-
-이 가이드를 통해 Linux 권한 관리 명령어를 체계적으로 학습하고 실무에 적용할 수 있습니다. 권한 관리는 시스템 보안의 핵심이므로 충분한 실습과 이해가 필요합니다.
