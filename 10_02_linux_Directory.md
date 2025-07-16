@@ -1,18 +1,20 @@
 ### 3.1 리눅스 파일 시스템 구조
 - **계층적 디렉터리 구조**
-  ```mermaid
-graph TD
-    A["/"] --> B["/bin"]
-    A --> C["/etc"]
-    A --> D["/home"]
-    A --> E["/usr"]
-    A --> F["/var"]
-    A --> G["/tmp"]
-    A --> H["/dev"]
-    A --> I["/proc"]
-    D --> J["/home/user1"]
-    D --> K["/home/user2"]
-  ```
+
+```mermaid
+graph TD;
+    root["/"]
+    root --> bin["/bin"]
+    root --> etc["/etc"]
+    root --> home["/home"]
+    root --> usr["/usr"]
+    root --> var["/var"]
+    root --> tmp["/tmp"]
+    root --> dev["/dev"]
+    root --> proc["/proc"]
+    home --> user1["/home/user1"]
+    home --> user2["/home/user2"]
+```
 
 ### 3.2 주요 디렉터리 설명
 - **시스템 디렉터리**
