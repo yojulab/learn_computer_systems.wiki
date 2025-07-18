@@ -32,8 +32,10 @@ echo "Hello World"
 # 화면에 "Hello World" 출력
 
 # 표준 에러 확인
-ls /nonexistent
 # 에러 메시지가 화면에 출력
+ls /nonexistent
+# 에러 메시지가 파일에 출력
+ls /nonexistent 2> error.log
 ```
 
 ## 리다이렉션 (Redirection)
