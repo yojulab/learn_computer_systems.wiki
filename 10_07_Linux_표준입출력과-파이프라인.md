@@ -10,6 +10,16 @@ Linux/Unix 시스템에서 모든 프로세스는 기본적으로 세 개의 파
 - **stdout (표준 출력, 1)**: 프로그램이 정상적인 결과를 출력하는 스트림
 - **stderr (표준 에러, 2)**: 프로그램이 오류 메시지를 출력하는 스트림
 
+```mermaid
+graph TD
+    A[프로그램]
+    B[표준 입력 stdin] --> A
+    A --> C[표준 출력 stdout]
+    A --> D[표준 에러 stderr]
+
+
+```
+
 ### 기본 동작
 
 ```bash
@@ -88,9 +98,9 @@ ls /home /nonexistent > output.txt 2>&1
 
 ```mermaid
 graph LR
-    A[명령어1] -->|stdout| B[|]
+    A[명령어1] -->|stdout| B[출력]
     B -->|stdin| C[명령어2]
-    C -->|stdout| D[|]
+    C -->|stdout| D[출력]
     D -->|stdin| E[명령어3]
 ```
 
