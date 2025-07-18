@@ -101,24 +101,3 @@ mv old_name.txt new_name.txt
 
 - 파일의 이름을 변경하려면 `mv` 명령어를 사용.
 
-
-### 시스템 관리 명령어
-1. **`sudo`**: 관리자 권한으로 명령을 실행합니다.
-```bash
-# 관리자 권한으로 패키지 설치
-sudo apt install git
-
-# 시스템 파일 수정 (관리자 권한이 필요)
-sudo nano /etc/hosts
-```
-2. **`apt`**: 패키지 설치, 업데이트, 삭제 등 패키지 관리를 수행합니다.
-```bash
-# 패키지 목록 업데이트
-sudo apt update
-
-# 패키지 설치
-sudo apt install vim
-
-# 패키지 삭제
-sudo apt remove vim
-```
