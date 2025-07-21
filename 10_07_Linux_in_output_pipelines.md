@@ -38,6 +38,18 @@ ls /nonexistent
 ls /nonexistent 2> error.log
 ```
 
+## 텍스트 처리 명령어
+명령어 | 주요 기능 | 주요 옵션 예시 | 사용 예시
+-- | -- | -- | --
+wc | 줄/단어/문자 수 확인 | -l, -w, -m, -c | wc -l file.txt
+sort | 라인 정렬 | -n, -r, -k, -u, -t | sort -n score.txt
+uniq | 연속 중복 제거 | -c, -d, -u | sort file.txt \| uniq -c
+grep | 패턴 검색 | -i, -v, -n, -r, -E | grep -rn "error" logs/
+cut | 필드 또는 문자 자르기 | -d, -f, -c | cut -d':' -f1 /etc/passwd
+tr | 문자 치환/삭제 | 없음 (인자 기반) | tr A-Z a-z, tr -d '\r'
+tail | 파일 끝부분 출력 | -n, -f | tail -f /var/log/messages
+diff | 파일 내용 비교 | -u, -y | diff -u old.txt new.txt
+
 ## 리다이렉션 (Redirection)
 
 ### 출력 리다이렉션
