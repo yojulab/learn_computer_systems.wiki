@@ -4,6 +4,13 @@
   - 명령어 해석기
   - 스크립팅 환경 제공
 
+###  로그인 셸 (예: tty, ssh, GUI 로그인 시)
+```text
+/etc/profile
+ └─> ~/.bash_profile
+       └─> (또는) ~/.bash_login
+       └─> (또는) ~/.profile
+```
 ### 주요 Shell 종류
 Shell 이름 | 경로 예시 | 특징 및 설명 | 기본 탑재 여부 | 주요 사용처
 -- | -- | -- | -- | --
