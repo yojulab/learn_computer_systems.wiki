@@ -1,4 +1,4 @@
--- wiki : [Shell_script](https://en.wikipedia.org/wiki/Shell_script)
+- **wiki : [Shell_script](https://en.wikipedia.org/wiki/Shell_script)**
 ### 셸(Shell)이란?
 - **셸의 역할과 기능**
   - 사용자와 커널 간의 인터페이스
