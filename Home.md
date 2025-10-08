@@ -1,4 +1,5 @@
-- doc with me : [00.ComputerSystem](https://docs.google.com/presentation/d/1UlpUtQa7M9QFtBMmxc4brv2QFVZIIpaS1oan_RSl2BE/edit?usp=sharing)
+- refer : [_yet](https://www.genspark.ai/agents?id=5167def1-2b26-415a-9cc8-41e786b54c43), [00.ComputerSystem](https://docs.google.com/presentation/d/1UlpUtQa7M9QFtBMmxc4brv2QFVZIIpaS1oan_RSl2BE/edit?usp=sharing)
+
 ## Operating System(운영체제)
 ![https://www.learncomputerscienceonline.com/operating-system/](https://www.learncomputerscienceonline.com/wp-content/uploads/2020/12/Operating-System-1.jpg)
 - [구조와 스케쥴링](https://velog.io/@seonja/%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C-Operating-System-%EA%B5%AC%EC%A1%B0%EC%99%80-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)
