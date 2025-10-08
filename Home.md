@@ -1,4 +1,4 @@
-- refer : [_yet](https://www.genspark.ai/agents?id=5167def1-2b26-415a-9cc8-41e786b54c43), [00.ComputerSystem](https://docs.google.com/presentation/d/1UlpUtQa7M9QFtBMmxc4brv2QFVZIIpaS1oan_RSl2BE/edit?usp=sharing)
+- refer : [_yet](https://www.genspark.ai/agents?id=5167def1-2b26-415a-9cc8-41e786b54c43), [00.ComputerSystem](https://docs.google.com/presentation/d/1UlpUtQa7M9QFtBMmxc4brv2QFVZIIpaS1oan_RSl2BE/edit?usp=sharing), [notebooklm](https://notebooklm.google.com/notebook/a5eb65b3-b0e3-4438-a5fd-a60bd5bd00ad)
 
 ## Operating System(운영체제)
 ![https://www.learncomputerscienceonline.com/operating-system/](https://www.learncomputerscienceonline.com/wp-content/uploads/2020/12/Operating-System-1.jpg)
