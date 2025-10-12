@@ -1,4 +1,5 @@
 #### [컴퓨터 인물 중심 발전사](https://www.genspark.ai/slides?project_id=5167def1-2b26-415a-9cc8-41e786b54c43) 
+#### [컴퓨터 : 하드웨어의 발전사](https://ospjlbss.gensparkspace.com/)
 #### [컴퓨터 시스템 및 리눅스 실무 가이드](https://www.genspark.ai/slides?project_id=3b347e26-c5a2-4bc3-a72c-3a5bd3befc41)
 
 - refer : [00.ComputerSystem](https://docs.google.com/presentation/d/1UlpUtQa7M9QFtBMmxc4brv2QFVZIIpaS1oan_RSl2BE/edit?usp=sharing), [notebooklm](https://notebooklm.google.com/notebook/a5eb65b3-b0e3-4438-a5fd-a60bd5bd00ad)
