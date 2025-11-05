@@ -1,3 +1,5 @@
+- [Linux 기본 명령어 완벽 가이드](https://uypimrtt.gensparkspace.com/)
+
 ### 프롬프트와 터미널
 - **프롬프트 구성 요소**
   ```bash
